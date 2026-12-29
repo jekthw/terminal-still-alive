@@ -1,0 +1,105 @@
+0|3|Forms FORM-29827281-12:
+3.05|5|Test Assessment Report
+5|5| 
+5|5| 
+8|9.49|This was a triumph.
+11.5|13.48|I'm making a note here:
+13.8|15.5|HUGE SUCCESS.
+16.3|19.03|It's hard to overstate
+19.03|21.2|my satisfaction.
+23.7|25.59|Aperture Science
+27.6|29.5|We do what we must
+29.6|31|because we can.
+32.65|35.85|For the good of all of us.
+36.1|38|Except the ones who are dead.
+38.3|38.3
+38.5|40|But there's no sense crying
+40|42.1|over every mistake.
+42.25|44|You just keep on trying
+44|46|till you run out of cake.
+46.15|48.1|And the science gets done.
+48.1|50|And you make a neat gun.
+50.3|51.4|For the people who are
+51.4|53|still alive.
+54.8|54.8|/cls
+54.85|55.4|Forms FORM-55551-5:
+55.4|56.5|Personnel File Addendum:
+56.5|56.5
+57.2|59.4|Dear <<Subject Name Here>>,
+59.4|59.4
+59.65|62.1|I'm not even angry.
+63.55|66.4|I'm being so sincere right now.
+68.85|72.1|Even though you broke my heart.
+72.3|73.9|And killed me.
+75.5|77.2|And tore me to pieces.
+79.7|83.2|And threw every piece into a fire
+84.8|87.9|As they burned it hurt because
+88.25|89.8|I was so happy for you!
+90.3|92.3|Now, these points of data
+92.3|94|make a beautiful line.
+94.3|96.3|And we're out of beta.
+96.3|98.1|We're releasing on time
+98.25|100.25|So I'm GLaD I got burned.
+100.25|102|Think of all the things we learned
+102|103.8|for the people who are
+103.8|105.8|still alive.
+107.3|107.3|/cls
+107.3|107.7|Forms FORM-55551-6:
+107.7|109.2|Personnel File Addendum Addendum:
+109.2|109.2
+110|111.9|One last thing:
+111.9|111.9
+112.1|113.8|Go ahead and leave me.
+115.7|119.8|I think I'd prefer to stay inside.
+121|124|Maybe you'll find someone else
+124.2|125.7|to help you.
+128|130.6|Maybe Black Mesa...
+131.75|135.8|THAT WAS A JOKE. FAT CHANCE.
+136.7|139.95|Anyway, this cake is great
+140.15|142.15|It's so delicious and moist.
+142.3|144|Look at me, still talking
+144|146|when there's Science to do.
+146.15|148.2|When I look out there,
+148.2|150.5|it makes me GLaD I'm not you.
+150.5|152.4|I've experiments to run.
+152.4|154.15|There is research to be done.
+154.3|156|On the people who are 
+156|158.05|still alive.
+158.5|158.5|/cls
+158.5|158.5
+158.5|158.5
+158.5|158.5
+158.6|160|PS: And believe me i am
+160|161.85|still alive.
+162.1|164|PPS: I'm doing science and I'm
+164|165.5|still alive.
+166|168|PPPS: I feel FANTASTIC and I'm
+168|169.5|still alive.
+169.5|169.5
+169.6|170.5|FINAL THOUGHT:
+170.5|172|While you're dying, I'll be
+172|173.4|still alive.
+173.4|173.4
+173.4|174.3|FINAL THOUGHT PS:
+174.3|176.1|And when you're dead, I will be
+176.1|177.5|still alive.
+178.2|178.2
+178.2|178.2
+178.4|179.6|STILL ALIVE
+179.6|179.6|/cls
+179.60|179.60|
+179.60|180.35|"Still Alive" (c) Valve Corp.
+180.35|181.10|Written by Jonathan Coulton.
+181.10|181.85|Vocals by Ellen McLain
+181.85|182.60|All rights reserved.
+182.60|182.80|
+182.80|183.55|Terminal player by:
+183.55|183.70|  __         __     __   __             
+183.70|183.85| |__|.-----.|  |--.|  |_|  |--.--.--.--.
+183.85|184.00| |  ||  -__||    < |   _|     |  |  |  |
+184.00|184.15| |  ||_____||__|__||____|__|__|________|
+184.15|184.30||___|                                   
+184.30|184.50|
+184.50|185.25|github.com/jekthw/terminal-still-alive
+185.25|185.45|
+185.45|186.20|End of transmission.

@@ -1,0 +1,237 @@
+10.00|10.75|>LIST PERSONNEL
+10.75|11.50|
+11.50|12.25|
+12.25|13.00|Gautam Babbar
+13.00|13.75|Ted Backman
+13.75|14.50|Kelly Bailey
+14.50|15.25|Jeff Ballinger
+15.25|16.00|Aaron Barber
+16.00|16.75|Jeep Barnett
+16.75|17.50|Jeremy Bennett
+17.50|18.25|Dan Berger
+18.25|19.00|Yahn Bernier
+19.00|19.75|Ken Birdwell
+19.75|20.50|Derrick Birum
+20.50|21.25|Mike Blaszczak
+21.25|22.00|Iestyn Bleasdale-Shepherd
+22.00|22.75|Chris Bokitch
+22.75|23.50|Steve Bond
+23.50|24.25|Matt Boone
+24.25|25.00|Antoine Bourdon
+25.00|25.75|Jamaal Bradley
+25.75|26.50|Jason Brashill
+26.50|27.25|Charlie Brown
+27.25|28.00|Charlie Burgin
+28.00|28.75|Andrew Burke
+28.75|29.50|Augusta Butlin
+29.50|30.25|Julie Caldwell
+30.25|31.00|Dario Casali
+31.00|31.75|Chris Chin
+31.75|32.50|Jess Cliffe
+32.50|33.25|Phil Co
+33.25|34.00|John Cook
+34.00|34.75|Christen Coomer
+34.75|35.50|Greg Coomer
+35.50|36.25|Scott Dalton
+36.25|37.00|Kerry Davis
+37.00|37.75|Jason Deakins
+37.75|38.50|Joe Demers
+38.50|39.25|Ariel Diaz
+39.25|40.00|Quintin Doroquez
+40.00|40.75|Jim Dose
+40.75|41.50|Chris Douglass
+41.50|42.25|Laura Dubuk
+42.25|43.00|Mike Dunkle
+43.00|43.75|Mike Durand
+43.75|44.50|Mike Dussault
+44.50|45.25|Dhabih Eng
+45.25|46.00|Katie Engel
+46.00|46.75|Chet Faliszek
+46.75|47.50|Adrian Finol
+47.50|48.25|Bill Fletcher
+48.25|49.00|Moby Francke
+49.00|49.75|Stephane Gaudette
+49.75|50.50|Kathy Gehrig
+50.50|51.25|Vitaliy Genkin
+51.25|52.00|Paul Graham
+52.00|52.75|Chris Green
+52.75|53.50|Chris Grinstead
+53.50|54.25|John Guthrie
+54.25|55.00|Aaron Halifax
+55.00|55.75|Reagan Halifax
+55.75|56.50|Leslie Hall
+56.50|57.25|Jeff Hameluck
+57.25|58.00|Joe Han
+58.00|58.75|Don Holden
+58.75|59.50|Jason Holtman
+59.50|60.25|Gray Horsfield
+60.25|61.00|Keith Huggins
+61.00|61.75|Jim Hughes
+61.75|62.50|Jon Huisingh
+62.50|63.25|Brian Jacobson
+63.25|64.00|Lars Jensvold
+64.00|64.75|Erik Johnson
+64.75|65.50|Jakob Jungels
+65.50|66.25|Rich Kaethler
+66.25|67.00|Steve Kalning
+67.00|67.75|Aaron Kearly
+67.75|68.50|Iikka Keranen
+68.50|69.25|David Kircher
+69.25|70.00|Eric Kirchmer
+70.00|70.75|Scott Klintworth
+70.75|71.50|Alden Kroll
+71.50|72.25|Marc Laidlaw
+72.25|73.00|Jeff Lane
+73.00|73.75|Tim Larkin
+73.75|74.50|Dan LeFree
+74.50|75.25|Isabelle LeMay
+75.25|76.00|Tom Leonard
+76.00|76.75|Jeff Lind
+76.75|77.50|Doug Lombardi
+77.50|78.25|Bianca Loomis
+78.25|79.00|Richard Lord
+79.00|79.75|Realm Lovejoy
+79.75|80.50|Randy Lundeen
+80.50|81.25|Scott Lynch
+81.25|82.00|Ido Magal
+82.00|82.75|Nick Maggiore
+82.75|83.50|John McCaskey
+83.50|84.25|Patrick McClard
+84.25|85.00|Steve McClure
+85.00|85.75|Hamish McKenzie
+85.75|86.50|Gary McTaggart
+86.50|87.25|Jason Mitchell
+87.25|88.00|Mike Morasky
+88.00|88.75|John Morello II
+88.75|89.50|Bryn Moslow
+89.50|90.25|Arsenio Navarro
+90.25|91.00|Gabe Newell
+91.00|91.75|Milton Ngan
+91.75|92.50|Jake Nicholson
+92.50|93.25|Martin Otten
+93.25|94.00|Nick Papineau
+94.00|94.75|Karen Prell
+94.75|95.50|Bay Raitt
+95.50|96.25|Tristan Reidford
+96.25|97.00|Alfred Reynolds
+97.00|97.75|Matt Rhoten
+97.75|98.50|Garret Rickey
+98.50|99.25|Dave Riller
+99.25|100.00|Elan Ruskin
+100.00|100.75|Matthew Russell
+100.75|101.50|Jason Ruymen
+101.50|102.25|David Sawyer
+102.25|103.00|Marc Scaparro
+103.00|103.75|Wade Schin
+103.75|104.50|Matthew Scott
+104.50|105.25|Aaron Seeler
+105.25|106.00|Jennifer Seeley
+106.00|106.75|Taylor Sherman
+106.75|107.50|Eric Smith
+107.50|108.25|Jeff Sorensen
+108.25|109.00|David Speyrer
+109.00|109.75|Jay Stelly
+109.75|110.50|Jeremy Stone
+110.50|111.25|Eric Strand
+111.25|112.00|Kim Swift
+112.00|112.75|Kelly Thornton
+112.75|113.50|Eric Twelker
+113.50|114.25|Carl Uhlman
+114.25|115.00|Doug Valente
+115.00|115.75|Bill Van Buren
+115.75|116.50|Gabe Van Engel
+116.50|117.25|Alex Vlachos
+117.25|118.00|Robin Walker
+118.00|118.75|Joshua Weier
+118.75|119.50|Andrea Wicklund
+119.50|120.25|Greg Winkler
+120.25|121.00|Erik Wolpaw
+121.00|121.75|Doug Wood
+121.75|122.50|Matt T. Wood
+122.50|123.25|Danika Wright
+123.25|124.00|Matt Wright
+124.00|124.75|Shawn Zabecki
+124.75|125.50|Torsten Zabka
+125.50|126.25|
+126.25|127.00|
+127.00|127.75|
+127.75|128.50|
+128.50|129.25|'Still Alive' by:
+129.25|130.00|Jonathan Coulton
+130.00|130.75|
+130.75|131.50|
+131.50|132.25|
+132.25|133.00|Voices:
+133.00|133.75|Ellen McLain - GlaDOS, Turrets
+133.75|134.50|Mike Patton - THE ANGER SPHERE
+134.50|135.25|
+135.25|136.00|
+136.00|136.75|
+136.75|137.50|Voice Casting:
+137.50|138.25|Shana LandsburgTeri Fiddleman
+138.25|139.00|
+139.00|139.75|
+139.75|140.50|
+140.50|141.25|
+141.25|142.00|Voice Recording:
+142.00|142.75|Pure Audio, Seattle, WA
+142.75|143.50|
+143.50|144.25|
+144.25|145.00|
+145.00|145.75|
+145.75|146.50|Voice recording
+146.50|147.25|scheduling and logistics:
+147.25|148.00|Pat Cockburn, Pure Audio
+148.00|148.75|
+148.75|149.50|
+149.50|150.25|
+150.25|151.00|
+151.00|151.75|Translations:
+151.75|152.50|SDL
+152.50|153.25|
+153.25|154.00|
+154.00|154.75|
+154.75|155.50|
+155.50|156.25|Crack Legal Team:
+156.25|157.00|Liam Lavery
+157.00|157.75|Karl Quackenbush
+157.75|158.50|Kristen Boraas
+158.50|159.25|Kevin Rosenfield
+159.25|160.00|Alan Bruggeman
+160.00|160.75|Dennis Tessier
+160.75|161.50|
+161.50|162.25|
+162.25|163.00|
+163.00|163.75|Thanks for the use of their face:
+163.75|164.50|Alesia Glidewell - Chell
+164.50|165.25|
+165.25|166.00|
+166.00|166.75|
+166.75|167.50|Special thanks to everyone at:
+167.50|168.25|Alienware
+168.25|169.00|ATI
+169.00|169.75|Dell
+169.75|170.50|Falcon Northwest
+170.50|171.25|Havok
+171.25|172.00|SOFTIMAGE
+172.00|172.75|and Don Kemmis, SLK Technologies
+172.75|172.95|
+172.95|173.15|
+173.15|173.35|
+173.35|173.55|
+173.55|173.75|
+173.75|173.95|
+173.95|174.15|
+174.15|174.35|
+174.35|174.55|
+174.55|175.30|THANK YOU FOR PARTICIPATING
+175.30|176.05|IN THIS
+176.05|176.80|ENRICHMENT CENTER ACTIVITY!!
+176.80|177.00|
+177.00|177.20|
+177.20|177.40|
+177.40|177.60|
+177.60|177.80|
+177.80|178.00|
+178.00|178.20|
+178.20|178.40|
